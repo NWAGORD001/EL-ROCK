@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EL-ROCK | Learn Skills. Earn Certificates. Get Jobs</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>EL-ROCK</h1>
+    <p>Learn Skills • Earn Certificates • Get Job-Ready</p>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h2>Upgrade Your Skills for the Future</h2>
+    <p>EL-ROCK helps you learn in-demand skills, earn certificates, and prepare for real job opportunities.</p>
+    <a href="#courses" class="btn">Explore Courses</a>
+  </div>
+</section>
+
+<section id="courses" class="courses">
+  <div class="container">
+    <h2>Our Popular Skills</h2>
+    <div class="grid">
+      <div class="card">Web Development</div>
+      <div class="card">Digital Marketing</div>
+      <div class="card">Data Analysis</div>
+      <div class="card">Graphic Design</div>
+      <div class="card">Finance & Trading</div>
+      <div class="card">Personal Development</div>
+    </div>
+  </div>
+</section>
+
+<section class="certification">
+  <div class="container">
+    <h2>Earn Certificates</h2>
+    <p>Complete courses and receive recognized certificates to boost your career and credibility.</p>
+  </div>
+</section>
+
+<section class="jobs">
+  <div class="container">
+    <h2>Job Opportunities</h2>
+    <p>We prepare learners with practical skills that employers are looking for.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="container">
+    <h2>Enroll / Contact Us</h2>
+
+    <!-- NETLIFY FORM -->
+    <form name="elrock-form" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="elrock-form" />
+
+      <input type="text" name="name" placeholder="Your Full Name" required />
+      <input type="email" name="email" placeholder="Your Email Address" required />
+      <select name="course" required>
+        <option value="">Select Skill</option>
+        <option>Web Development</option>
+        <option>Digital Marketing</option>
+        <option>Data Analysis</option>
+        <option>Graphic Design</option>
+        <option>Finance</option>
+      </select>
+      <textarea name="message" placeholder="Your Message"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 EL-ROCK. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
